@@ -1,1 +1,1 @@
-# crop-disease-detector.
+# crop-disease-detector
